@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgriMonitor - Smart Agriculture Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>&#127793; AgriMonitor</h1>
+  <div class="connection-status">
+    <span class="status-dot" id="statusDot"></span>
+    <span id="statusText">Connecting...</span>
+  </div>
+</header>
+
+<div class="dashboard">
+  <div class="card">
+    <h3>Temperature</h3>
+    <div class="metric-value" id="tempValue">--</div>
+    <div class="metric-label">Celsius</div>
+  </div>
+
+  <div class="card">
+    <h3>Humidity</h3>
+    <div class="metric-value" id="humidityValue">--</div>
+    <div class="metric-label">Percent</div>
+  </div>
+
+  <div class="card">
+    <h3>Soil Moisture</h3>
+    <div class="metric-value" id="soilValue">--</div>
+    <div class="metric-label">Percent</div>
+  </div>
+
+  <div class="card">
+    <h3>Crop Health Status</h3>
+    <div class="health-badge" id="healthBadge">--</div>
+    <div class="recommendation-box" id="recommendationBox"></div>
+  </div>
+
+  <div class="card">
+    <h3>Sensor Details</h3>
+    <div class="reading-grid">
+      <div class="reading-item">
+        <div class="label">Battery</div>
+        <div class="value" id="batteryValue">--</div>
+      </div>
+      <div class="reading-item">
+        <div class="label">Signal</div>
+        <div class="value" id="signalValue">--</div>
+      </div>
+      <div class="reading-item">
+        <div class="label">Sensor ID</div>
+        <div class="value" id="sensorId">--</div>
+      </div>
+      <div class="reading-item">
+        <div class="label">Location</div>
+        <div class="value" id="location">--</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Alerts</h3>
+    <div class="alert-log" id="alertLog">
+      <div style="color:#475569;font-size:0.85rem">No alerts yet. Waiting for sensor data...</div>
+    </div>
+  </div>
+
+  <div class="card reading-history">
+    <h3>Reading History</h3>
+    <div class="chart-container">
+      <canvas id="historyChart"></canvas>
+    </div>
+  </div>
+</div>
+
+<div style="text-align:center;padding:1rem;color:#475569;font-size:0.75rem">
+  Module 5 — IoT & WebSocket Integration | Smart Agriculture Monitoring System
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>
